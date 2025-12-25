@@ -1,0 +1,30 @@
+meja rias,3,1500000
+kursi bar,8,750000
+sofa sudut,2,5200000
+meja kopi,6,600000
+rak sepatu,10,350000
+lemari arsip,4,1800000
+meja resepsionis,1,4500000
+kursi lipat,20,150000
+nakas,5,700000
+dipan besi,6,2200000
+kursi taman,8,500000
+meja taman,4,900000
+lemari dapur,3,2600000
+rak dinding,12,300000
+meja tv minimalis,5,1300000
+kursi santai,6,1100000
+meja kerja,7,1700000
+lemari buku,4,2400000
+kursi makan,16,400000
+meja konsol,3,1600000
+bangku panjang,9,550000
+lemari sepatu,5,1900000
+meja kasir,2,2800000
+kursi pijat,1,12500000
+meja rapat,2,6000000
+partisi ruangan,6,2100000
+meja sudut,4,850000
+kursi rotan,7,950000
+lemari kaca,3,3200000
+meja lipat,10,650000
